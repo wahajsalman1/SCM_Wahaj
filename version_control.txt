@@ -1,0 +1,1 @@
+Safe experimentation: Developers can create separate branches to build features or test fixes without breaking the main, working codebase
